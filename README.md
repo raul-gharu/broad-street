@@ -2,7 +2,9 @@
 
 A modern-era 2.5D side-scrolling belt-scroller beat 'em up (Streets of Rage meets John Wick) set across three recognisable Birmingham, UK landmarks, built with **Phaser 4.3 + TypeScript + Vite** and **Agent Sprite Forge Hi-Bit** pixel art.
 
-Play live on GitHub Pages: **[https://raul-gharu.github.io/broad-street/](https://raul-gharu.github.io/broad-street/)**
+Play live on GitHub Pages: **[https://raul-gharu.github.io/broad-street-neon/](https://raul-gharu.github.io/broad-street-neon/)**
+
+Repository: **[https://github.com/raul-gharu/broad-street-neon](https://github.com/raul-gharu/broad-street-neon)**
 
 ## Features
 
