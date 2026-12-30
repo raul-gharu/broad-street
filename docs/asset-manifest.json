@@ -1,0 +1,132 @@
+{
+  "schema": "broad-street.asset-manifest.v1",
+  "project": "Broad Street (3-Level Demo)",
+  "engine": "Phaser 4.3 + TypeScript + Vite",
+  "art_direction": {
+    "finish": "Agent Sprite Forge Hi-Bit (forge_hibit.py)",
+    "filtering": "nearest (pixelArt: true, roundPixels: true)",
+    "logical_canvas": "960x540",
+    "street_depth_band_y": [336, 498]
+  },
+  "assets": [
+    {
+      "id": "title_keyart",
+      "path": "assets/backgrounds/title_keyart.png",
+      "size": "480x270",
+      "role": "Title screen Birmingham dusk key art",
+      "source": { "kind": "ai_generated_then_hibit_quantised", "pipeline": "generate_image -> forge_hibit.pixelize_plate" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "bg_level1_handsworth",
+      "path": "assets/backgrounds/bg_level1_handsworth.png",
+      "size": "640x360",
+      "role": "Level 1 Handsworth Park late golden hour parallax landmark plate",
+      "source": { "kind": "ai_generated_then_hibit_quantised", "pipeline": "generate_image -> forge_hibit.pixelize_plate" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "bg_level2_bullring",
+      "path": "assets/backgrounds/bg_level2_bullring.png",
+      "size": "640x360",
+      "role": "Level 2 The Bullring & St Martin's Square rain-slicked dusk parallax plate",
+      "source": { "kind": "ai_generated_then_hibit_quantised", "pipeline": "generate_image -> forge_hibit.pixelize_plate" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "bg_level3_digbeth",
+      "path": "assets/backgrounds/bg_level3_digbeth.png",
+      "size": "640x360",
+      "role": "Level 3 Digbeth Bordesley Viaduct & Custard Factory midnight parallax plate",
+      "source": { "kind": "ai_generated_then_hibit_quantised", "pipeline": "generate_image -> forge_hibit.pixelize_plate" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "portrait_hero_tiers",
+      "paths": [
+        "assets/portraits/portrait_hero_t0.png",
+        "assets/portraits/portrait_hero_t1.png",
+        "assets/portraits/portrait_hero_t2.png",
+        "assets/portraits/portrait_hero_t3.png"
+      ],
+      "size": "64x64",
+      "role": "Dynamic 4-tier blood-reactive cream suit HUD portraits",
+      "source": { "kind": "ai_generated_then_hibit_quantised", "pipeline": "generate_image -> forge_hibit.pixelize_plate -> deterministic blood tiers" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "portrait_bosses",
+      "paths": [
+        "assets/portraits/portrait_boss1.png",
+        "assets/portraits/portrait_boss2.png",
+        "assets/portraits/portrait_boss3.png"
+      ],
+      "size": "64x64",
+      "role": "End-of-level boss intro & HUD portraits",
+      "source": { "kind": "ai_generated_then_hibit_quantised", "pipeline": "generate_image -> forge_hibit.pixelize_plate" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "hero_spritesheets",
+      "paths": [
+        "assets/sprites/hero_t0.png",
+        "assets/sprites/hero_t1.png",
+        "assets/sprites/hero_t2.png",
+        "assets/sprites/hero_t3.png"
+      ],
+      "frame_size": "64x64",
+      "frames": 48,
+      "pivot": "bottom-centre (0.5, 0.90)",
+      "role": "Hero 4-tier blood-reactive martial arts + gun-fu animation sheets",
+      "source": { "kind": "procedural_4x_cel_to_hibit", "pipeline": "build_art_pipeline.py -> forge_hibit.mode_downsample_blocks + outline_ring" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "enemy_spritesheets",
+      "paths": [
+        "assets/sprites/enemy_brawler.png",
+        "assets/sprites/enemy_striker.png",
+        "assets/sprites/enemy_thug.png",
+        "assets/sprites/enemy_gunman.png"
+      ],
+      "frame_size": "64x64",
+      "frames": 24,
+      "pivot": "bottom-centre (0.5, 0.90)",
+      "role": "Street enemy archetype sprite sheets",
+      "source": { "kind": "procedural_4x_cel_to_hibit", "pipeline": "build_art_pipeline.py -> forge_hibit.mode_downsample_blocks + outline_ring" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "boss_spritesheets",
+      "paths": [
+        "assets/sprites/boss_bandstand.png",
+        "assets/sprites/boss_bullring.png",
+        "assets/sprites/boss_digbeth.png"
+      ],
+      "frame_size": "80x80",
+      "frames": 24,
+      "pivot": "bottom-centre (0.5, 0.90)",
+      "role": "Imposing end-of-level boss sprite sheets",
+      "source": { "kind": "procedural_4x_cel_to_hibit", "pipeline": "build_art_pipeline.py -> forge_hibit.mode_downsample_blocks + outline_ring" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "props_and_pickups",
+      "paths": [
+        "assets/props/props_sheet.png",
+        "assets/props/pickups_sheet.png"
+      ],
+      "frame_sizes": ["48x48", "32x32"],
+      "role": "11 Birmingham destructible props (intact + damaged) and 3 gameplay pickups",
+      "source": { "kind": "procedural_4x_cel_to_hibit", "pipeline": "build_art_pipeline.py -> forge_hibit.mode_downsample_blocks + outline_ring" },
+      "technical_checks_passed": true
+    },
+    {
+      "id": "web_audio_soundtrack_and_sfx",
+      "path": "src/audio/SoundEngine.ts",
+      "role": "3 procedural dark electronic/synth stage soundtracks + boss layers + layered combat SFX",
+      "source": { "kind": "original_procedural_web_audio", "license": "MIT" },
+      "technical_checks_passed": true
+    }
+  ]
+}

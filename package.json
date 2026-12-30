@@ -1,0 +1,22 @@
+{
+  "name": "broad-street",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Broad Street — A 2.5D Birmingham belt-scroller beat 'em up built with Phaser 4, TypeScript, Vite, and Hi-Bit pixel art.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "typecheck": "tsc --noEmit",
+    "test:rules": "npx tsx --test src/rules/combat.test.ts"
+  },
+  "dependencies": {
+    "phaser": "^4.3.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.0",
+    "typescript": "^5.8.0",
+    "vite": "^6.3.0"
+  }
+}

@@ -1,0 +1,18 @@
+# Staging runs and local agent logs
+forge-work/
+.forge/
+.game-loop/
+
+# Dependencies and build artefacts
+node_modules/
+dist/
+build/
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
